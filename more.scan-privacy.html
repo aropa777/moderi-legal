@@ -52,12 +52,12 @@
 
         <h2>Article 2 (File access and processing)</h2>
         <p>(1) The App accesses only folders you choose yourself or allow once (for example, a folder to scan, the Downloads and Desktop folders for Quick Scan, folders to back up, and an external-drive folder). macOS manages this permission.</p>
-        <p>(2) When scanning, the App reads each file's name, location, size, type, creation date and modification date.</p>
+        <p>(2) When scanning, the App reads each file's name, location, size, type, creation date and modification date. For PNG files whose names start with IMG_, it also reads the image dimensions to tell whether they are screenshots.</p>
         <p>(3) The following features read file contents or information attached to files. All processing happens on your Mac, and neither the contents nor the results are sent to the developer or anywhere else.</p>
         <ol>
             <li>Finding identical files: the App reads the contents of files with the same size to calculate a comparison value.</li>
             <li>Preview: the App shows a file you select using macOS Quick Look.</li>
-            <li>File details: the App reads font names in font files, the width and height of images, and the download-source record macOS keeps for downloaded files (only the site name is shown on screen).</li>
+            <li>File details: the App reads font names in font files, the names and versions of apps and Xcode archives, the width and height of images, and the download-source record macOS keeps for downloaded files (only the site name is shown on screen).</li>
             <li>Code-folder check in the Backup tab: the App reads the configuration and history files in a folder's <code>.git</code> directory to show the remote repository's site name and whether there is work not yet pushed. This does not connect to the internet.</li>
             <li>External-drive copy: when you choose to copy, the App copies files to your external drive (Article 3).</li>
         </ol>
@@ -112,8 +112,8 @@
             <ul>
                 <li>Country: United States</li>
                 <li>Information transferred: email address, inquiry content</li>
-                <li>When and how: sent over the internet when the developer drafts a reply</li>
-                <li>Work entrusted (purpose): drafting replies</li>
+                <li>When and how: sent over the internet when inquiries are summarized and replies drafted after the email arrives</li>
+                <li>Work entrusted (purpose): summarizing inquiries and drafting replies</li>
                 <li>Retention: under the <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a></li>
                 <li>Contact: <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a> · <a href="https://privacy.anthropic.com">Anthropic Privacy Center</a></li>
             </ul>
