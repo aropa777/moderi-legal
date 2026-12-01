@@ -12,21 +12,16 @@
             color: #e0e0e0;
             line-height: 1.7;
         }
-        .container {
-            max-width: 720px;
-            margin: 0 auto;
-            padding: 60px 24px;
-        }
-        .logo {
-            font-family: 'SF Mono', monospace;
-            font-size: 20px;
-            color: #FF8C00;
-            margin-bottom: 48px;
-        }
+        .container { max-width: 720px; margin: 0 auto; padding: 60px 24px; }
+        .logo { font-family: 'SF Mono', monospace; font-size: 20px; color: #FF8C00; margin-bottom: 48px; }
+        .lang { float: right; font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; }
         h1 { font-size: 32px; font-weight: 700; color: #ffffff; margin-bottom: 8px; }
         .updated { font-size: 14px; color: #666; margin-bottom: 48px; }
         h2 { font-size: 18px; font-weight: 600; color: #FF8C00; margin: 40px 0 12px; }
         p { color: #aaa; margin-bottom: 16px; }
+        ol, ul { color: #aaa; margin: -8px 0 16px; padding-left: 22px; }
+        li { margin: 4px 0; }
+        code { font-family: 'SF Mono', monospace; font-size: 13px; color: #ccc; word-break: break-all; }
         .highlight {
             background: rgba(255, 140, 0, 0.08);
             border-left: 3px solid #FF8C00;
@@ -35,48 +30,124 @@
             margin: 24px 0;
             color: #ccc;
         }
-        footer {
-            margin-top: 80px;
-            padding-top: 24px;
-            border-top: 1px solid #1a1a1a;
-            color: #444;
-            font-size: 13px;
-        }
+        .box { border: 1px solid #2a2218; border-radius: 8px; padding: 14px 18px 4px; margin: 0 0 16px; }
+        .box strong { display: block; color: #ddd; margin-bottom: 6px; }
+        .box ul { margin: 0 0 12px; }
+        footer { margin-top: 80px; padding-top: 24px; border-top: 1px solid #1a1a1a; color: #444; font-size: 13px; }
         a { color: #FF8C00; text-decoration: none; }
     </style>
 </head>
 <body>
     <div class="container">
-        <div class="logo">more.scan</div>
+        <div class="logo">more.scan <span class="lang"><a href="./more.scan-privacy-ko.html">한국어</a></span></div>
         <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: June 1, 2026</p>
+        <p class="updated">Last updated: December 1, 2026 · Effective: December 1, 2026 · <a href="#history">History</a></p>
 
         <div class="highlight">
-            more.scan does not collect, store, or transmit any personal data. All file scanning and analysis happens entirely on your device.
+            The more.scan app does not collect your personal data. Folder scans, file cleanup and external-drive backups all happen on your Mac, and the app never sends file contents, names or paths to the developer or anywhere else. The only personal data the developer receives is an email you choose to send (Article 7).
         </div>
 
-        <h2>Information We Do Not Collect</h2>
-        <p>more.scan does not collect any personally identifiable information. We do not access, read, upload, or share your files or file contents with any third party.</p>
+        <h2>Article 1 (Information the app collects)</h2>
+        <p>None. more.scan (the "App") does not send the developer any personal data such as your name, email address, device identifiers or usage history. There is no sign-up or sign-in, and the App uses no analytics, tracking, advertising or crash-reporting tools. The developer receives the information in Article 7 only if you send a support email.</p>
 
-        <h2>File Access</h2>
-        <p>more.scan requires access to folders you explicitly select. This access is used solely to scan and display file information within the app. No file data is transmitted off your device.</p>
+        <h2>Article 2 (File access and processing)</h2>
+        <p>(1) The App accesses only folders you choose yourself or allow once (for example, a folder to scan, the Downloads and Desktop folders for Quick Scan, folders to back up, and an external-drive folder). macOS manages this permission.</p>
+        <p>(2) When scanning, the App reads each file's name, location, size, type, creation date and modification date.</p>
+        <p>(3) The following features read file contents or information attached to files. All processing happens on your Mac, and neither the contents nor the results are sent to the developer or anywhere else.</p>
+        <ol>
+            <li>Finding identical files: the App reads the contents of files with the same size to calculate a comparison value.</li>
+            <li>Preview: the App shows a file you select using macOS Quick Look.</li>
+            <li>File details: the App reads font names in font files, the width and height of images, and the download-source record macOS keeps for downloaded files (only the site name is shown on screen).</li>
+            <li>Code-folder check in the Backup tab: the App reads the configuration and history files in a folder's <code>.git</code> directory to show the remote repository's site name and whether there is work not yet pushed. This does not connect to the internet.</li>
+            <li>External-drive copy: when you choose to copy, the App copies files to your external drive (Article 3).</li>
+        </ol>
+        <p>(4) "Verify Backup" compares only the paths and sizes of files in the backup folder you choose; it does not read file contents.</p>
+        <p>(5) Scan results (file lists) are not saved on your Mac and are gone when you quit the App.</p>
 
-        <h2>Purchases</h2>
-        <p>In-app purchases are processed entirely by Apple through the App Store. We do not collect or store any payment information.</p>
+        <h2>Article 3 (External-drive backup)</h2>
+        <p>(1) The App copies the files you choose into a new dated folder inside the external-drive folder you choose. It does not move or delete the originals.</p>
+        <p>(2) The App does not encrypt the copies. Signing and secret-key files are not copied by default; they are copied only if you select them.</p>
+        <p>(3) The copies exist only on your external drive, and the developer cannot access them. If you lose the drive, others may be able to see what is on it, so keep sensitive files on an encrypted disk.</p>
 
-        <h2>Analytics</h2>
-        <p>more.scan does not use any analytics, tracking, or crash reporting services. No usage data is collected.</p>
+        <h2>Article 4 (Information stored only on this Mac)</h2>
+        <p>(1) The App stores the following in its own app folder on this Mac. This information is not sent to the developer.</p>
+        <ol>
+            <li>The five most recently scanned folders, and access permissions for folders chosen for Quick Scan, Backup and Verify Backup (as macOS security bookmarks, which contain the folder locations)</li>
+            <li>Settings (for example, background motion, Liquid Glass, "don't select items marked Risky", large-file and old-file thresholds, selection keys, and the number of backups to keep)</li>
+            <li>The cleanup count used to decide when to ask for an App Store rating, and the numbers of notices you have already seen</li>
+        </ol>
+        <p>(2) Moving the App to the Trash may leave this information on your Mac. To remove all of it, delete the App and then delete the <code>~/Library/Containers/com.danieljstudio.morescan</code> folder.</p>
 
-        <h2>Children's Privacy</h2>
-        <p>more.scan does not knowingly collect any information from children under the age of 13.</p>
+        <h2>Article 5 (When the App connects to the internet)</h2>
+        <ol>
+            <li>Update and notice check: each time the App launches, it downloads one public file from GitHub Pages (aropa777.github.io). No user or file information is sent. GitHub may keep standard web request logs (such as IP addresses) under the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</li>
+            <li>App Store: the App communicates with the Apple App Store to request a rating and, in versions with purchases, to show prices, make purchases, start a trial and restore purchases.</li>
+            <li>When you tap a link in the App (Terms, Privacy Policy, App Store, support email), your browser or mail app opens.</li>
+        </ol>
 
-        <h2>Changes to This Policy</h2>
-        <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated date.</p>
+        <h2>Article 6 (Payments)</h2>
+        <p>Purchases and payments for the App are processed by Apple, and the developer does not access your payment details (such as card numbers). Payment-related personal data is governed by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
 
-        <h2>Contact</h2>
-        <p>If you have any questions, please contact us at <a href="mailto:moreri.support@gmail.com">moreri.support@gmail.com</a></p>
+        <h2>Article 7 (Information received through support email)</h2>
+        <p>(1) If you send a support email (<a href="mailto:moreri.support@gmail.com">moreri.support@gmail.com</a>), the developer receives:</p>
+        <ol>
+            <li>Email address: the sender's email address and the name shown in the email</li>
+            <li>Inquiry content: the message body and attachments (for example, screenshots), and any information you include such as your device or app version</li>
+        </ol>
+        <p>(2) The developer uses this information only to answer your inquiry, investigate and fix problems, and handle complaints such as payments and refunds. Replies are drafted with AI and checked by the person in charge before they are sent. The developer does not send marketing email and does not give this information to anyone else except as required by law.</p>
+        <p>(3) Support emails are kept for 1 year from the day the inquiry is resolved. However, records of payment-related complaints or disputes are kept for 3 years under the Korean Act on the Consumer Protection in Electronic Commerce.</p>
+        <p>(4) When the retention period ends, the email is deleted from the mailbox without delay and the trash is emptied. App-improvement notes keep only the inquiry content with the email address, name and contact details removed, so that you cannot be identified from them.</p>
+        <p>(5) The developer entrusts the following work to other companies, and in the process the information is transferred outside Korea.</p>
+        <div class="box">
+            <strong>Google LLC (Gmail)</strong>
+            <ul>
+                <li>Country: United States</li>
+                <li>Information transferred: email address, inquiry content</li>
+                <li>When and how: sent over the internet when you send the email</li>
+                <li>Work entrusted (purpose): storing email</li>
+                <li>Retention: as in paragraph (3). Copies remaining on Google's systems after deletion are handled under Google's Privacy Policy.</li>
+                <li>Contact: <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+            </ul>
+            <strong>Anthropic PBC (Claude)</strong>
+            <ul>
+                <li>Country: United States</li>
+                <li>Information transferred: email address, inquiry content</li>
+                <li>When and how: sent over the internet when the developer drafts a reply</li>
+                <li>Work entrusted (purpose): drafting replies</li>
+                <li>Retention: under the <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a></li>
+                <li>Contact: <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a> · <a href="https://privacy.anthropic.com">Anthropic Privacy Center</a></li>
+            </ul>
+        </div>
+        <p>If you do not want your information transferred outside Korea, do not send a support email. In that case, you cannot receive a reply by email.</p>
+        <p>(6) You may ask, by support email, to access, correct, delete or stop the processing of the information you sent. The developer will act on your request within 10 days of receiving it and tell you the result.</p>
+        <p>(7) The developer manages the email account so that only the developer can sign in to it.</p>
 
-        <footer>&copy; 2026 Youngjin Jang (danielj). All rights reserved.</footer>
+        <h2>Article 8 (Children's privacy)</h2>
+        <p>The App does not collect personal data from anyone, including children under 14. Children under 14 should not send a support email without the consent of a parent or legal guardian.</p>
+
+        <h2>Article 9 (Privacy officer and contact)</h2>
+        <p>(1) The privacy officer oversees the handling of personal data and is responsible for handling users' complaints and remedies related to personal data.</p>
+        <ul>
+            <li>Email: <a href="mailto:moreri.support@gmail.com">moreri.support@gmail.com</a></li>
+        </ul>
+        <p>(2) You may also report or seek advice about a privacy violation from the following Korean agencies.</p>
+        <ul>
+            <li>Personal Information Infringement Report Center (privacy.kisa.or.kr / 118 in Korea)</li>
+            <li>Personal Information Dispute Mediation Committee (kopico.go.kr / 1833-6972)</li>
+        </ul>
+
+        <h2>Article 10 (Changes to this policy)</h2>
+        <p>(1) If this policy changes, the update will be posted on this page, and significant changes will be announced in the App's release notes (or an in-app notice).</p>
+        <p>(2) If the App starts collecting new information or a change is unfavorable to users, notice will be given at least 7 days before it takes effect, and consent will be requested again in the App if needed.</p>
+
+        <h2 id="history">History</h2>
+        <ul>
+            <li>December 1, 2026: Described when the App reads file contents (identical-file comparison, preview, file details, backup) and corrected the statement that it does not read file contents; added external-drive backup, information stored only on this Mac, and internet connections (update check, App Store); added the purpose, retention, deletion, entrusted processing and overseas transfer, AI-drafted replies, user rights and privacy officer for support email; numbered the articles and tidied the wording</li>
+            <li>October 11, 2026: Changed the support email address</li>
+            <li>June 1, 2026: First published</li>
+        </ul>
+
+        <footer>&copy; 2026 Daniel J Studio</footer>
     </div>
 </body>
 </html>
