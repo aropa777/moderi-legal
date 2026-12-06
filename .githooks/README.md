@@ -16,7 +16,7 @@
 ## 파일 → 담당 앱
 | 앱 | 파일 |
 |---|---|
-| 우리의하루 | `privacy.html`, `privacy_*.html`(직전판), `terms.html` |
+| 우리의하루 | `privacy.html`, `privacy_*.html`(직전판), `terms.html`, 영어 참고 번역 `privacy-en.html`·`terms-en.html` |
 | 스왑백 | `swapback-*`, `swapback.html`, 옛 주소 `more.hopback-*`, `more.jump-*` |
 | 모어스캔 | `more.scan-*` |
 | 모어갈렌 | `more.galene-*` |
