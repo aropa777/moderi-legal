@@ -8,6 +8,7 @@ case "$1" in
   gameplaybox*)                                 echo "게임플레이박스" ;;
   dandan*)                                      echo "단단" ;;
   autoscroll*)                                  echo "스크롤서포터" ;;
+  nab-*)                                        echo "냅" ;;
   more.reading*)                                echo "모어리딩" ;;
   README.md|_config.yml|.githooks/*)            echo "공통" ;;
   *)                                            echo "" ;;

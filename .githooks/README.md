@@ -23,5 +23,6 @@
 | 게임플레이박스 | `gameplaybox-*` |
 | 단단 | `dandan-*` |
 | 스크롤서포터 | `autoscroll-*` |
+| 냅 | `nab-*` |
 | 모어리딩 | `more.reading-*` |
 | 공통 | `README.md`, `_config.yml`, `.githooks/` |
